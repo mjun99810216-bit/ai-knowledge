@@ -1,2 +1,4 @@
 .env
 venv/
+tickets.json
+__pycache__/
